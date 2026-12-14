@@ -17,6 +17,7 @@ import type { TransformOptions } from '../option/index.js'
 import { LangFileConverter } from '../lang/converter.js'
 import { JsonPatch } from '../json/patch.js'
 import { normalize } from 'node:path'
+import { Buffer } from 'node:buffer'
 
 /**
  * @public

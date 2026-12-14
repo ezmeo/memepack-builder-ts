@@ -1,5 +1,5 @@
 {
-  "name": "memepack-builder",
+  "name": "@ezmeo/memepack-builder",
   "version": "0.6.0",
   "description": "Build memified Minecraft resource pack",
   "types": "lib/index.d.ts",
@@ -12,13 +12,13 @@
     "watch": "tsc --watch",
     "emit-type": "tsc --emitDeclarationOnly",
     "bundle": "esbuild src/index.ts --bundle --minify --format=esm --platform=node --target=node18 --packages=external --outdir=lib --sourcemap",
-    "build": "pnpm clear && pnpm bundle && pnpm emit-type && api-extractor run --local --verbose && rimraf ./types",
+    "build": "npm run clear && npm run bundle && npm run emit-type && api-extractor run --local --verbose && rimraf ./types",
     "clear": "rimraf ./lib ./types",
     "pretty": "prettier --write src/",
-    "prepublish": "pnpm build"
+    "prepublish": "npm run build"
   },
   "author": "MysticNebula70 <alpha513001@gmail.com>",
-  "repository": "https://github.com/Teahouse-Studios/memepack-builder-ts.git",
+  "repository": "https://github.com/ezmeo/memepack-builder-ts.git",
   "license": "Apache-2.0",
   "dependencies": {
     "fs-extra": "^11.4.1",
@@ -26,15 +26,15 @@
     "yazl": "^3.3.1"
   },
   "devDependencies": {
-    "@microsoft/api-extractor": "^7.60.2",
+    "@microsoft/api-extractor": "^7.61.0",
     "@types/fs-extra": "^11.0.4",
     "@types/klaw": "^3.0.8",
-    "@types/node": "^24.19.3",
+    "@types/node": "26.6.11",
     "@types/yazl": "^3.3.1",
     "esbuild": "^0.28.2",
     "prettier": "^3.10.1",
     "rimraf": "^6.1.4",
-    "typescript": "^5.9.3"
+    "typescript": "^7.0.2"
   },
   "engines": {
     "node": ">=18.0.0"
@@ -43,5 +43,7 @@
     "minecraft",
     "resourcepack"
   ],
-  "packageManager": "pnpm@10.34.9"
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
 }

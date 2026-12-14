@@ -3,7 +3,7 @@ import type { ResourceModule, MemeModule } from '../module/index.js'
 import { type ArchiveMap, generateArchiveEntries } from '../archive/index.js'
 import { _mergeCollectionIntoResource, _priorityToArray } from '../utils/index.js'
 import type { BaseBuildOptions } from '../option/index.js'
-
+import { Buffer } from 'node:buffer'
 /**
  * @public
  */

@@ -17,6 +17,7 @@ import {
   _isFileEntry,
   _isJsonEntry,
 } from '../archive/index.js'
+import { Buffer } from 'node:buffer'
 
 /**
  * @public
