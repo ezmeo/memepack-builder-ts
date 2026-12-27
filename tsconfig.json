@@ -9,7 +9,6 @@
     "rootDir": "./src",
     "outDir": "./types",
     "strict": true,
-    "esModuleInterop": true,
     "resolveJsonModule": true,
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true

@@ -59,6 +59,8 @@ export class JavaPackBuilder extends PackBuilder {
   }
 
   #applyMcMetaModification(mcMetaOptions: TransformOptions): ArchiveJsonEntry {
+  
+  // https://zh.minecraft.wiki/w/Pack.mcmeta#%E7%89%88%E6%9C%AC%E9%AA%8C%E8%AF%81
     const mcMetaDetail = this.entries.get('pack.mcmeta')
     if (!mcMetaDetail) {
       throw new Error('pack.mcmeta does not exist')

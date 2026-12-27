@@ -21,7 +21,7 @@
     },
     {
       "groupName": "dev dependencies",
-      "matchPackageNames": ["prettier", "rimraf", "typescript", "@microsoft/api-extractor"]
+      "matchPackageNames": ["oxlint", "oxfmt", "rimraf", "typescript", "@microsoft/api-extractor"]
     },
     {
       "matchUpdateTypes": ["minor", "patch", "pin", "digest"],

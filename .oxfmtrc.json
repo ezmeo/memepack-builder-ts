@@ -1,0 +1,17 @@
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "trailingComma": "es5",
+  "tabWidth": 2,
+  "printWidth": 100,
+  "semi": false,
+  "singleQuote": true,
+  "ignorePatterns": [
+    ".vscode",
+    "dist",
+    "lib",
+    "tests/java",
+    "tests/bedrock",
+    "tests/out",
+    "node_modules"
+  ]
+}

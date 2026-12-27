@@ -15,7 +15,8 @@
     "build": "npm run clear && npm run bundle && npm run emit-type && api-extractor run --local --verbose && rimraf ./types",
     "clear": "rimraf ./lib ./types",
     "pretty": "prettier --write src/",
-    "prepublish": "npm run build"
+    "prepublish": "npm run build",
+    "lint": "oxlint"
   },
   "author": "MysticNebula70 <alpha513001@gmail.com>",
   "repository": "https://github.com/ezmeo/memepack-builder-ts.git",
@@ -26,15 +27,16 @@
     "yazl": "^3.3.1"
   },
   "devDependencies": {
-    "@microsoft/api-extractor": "^7.61.0",
+    "@microsoft/api-extractor": "^7.61.2",
     "@types/fs-extra": "^11.0.4",
     "@types/klaw": "^3.0.8",
-    "@types/node": "26.6.11",
+    "@types/node": "^26.6.12",
     "@types/yazl": "^3.3.1",
     "esbuild": "^0.28.2",
-    "prettier": "^3.10.1",
-    "rimraf": "^6.1.4",
-    "typescript": "^7.0.2"
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
+    "rimraf": "^6.1.6",
+    "typescript": "^7.1.2"
   },
   "engines": {
     "node": ">=18.0.0"
