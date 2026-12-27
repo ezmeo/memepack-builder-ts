@@ -5,31 +5,23 @@ on:
     tags:
       - 'v*'
 
-permissions: {}
+permissions:
+  id-token: write # Required for OIDC
+  contents: read
 
 jobs:
   release:
-    permissions:
-      id-token: write
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-        with:
-          fetch-depth: 0
-
-      - uses: pnpm/action-setup@v6
 
       - uses: actions/setup-node@v7
         with:
           node-version: lts/*
-          registry-url: https://registry.npmjs.org/
-          cache: pnpm
+          registry-url: 'https://registry.npmjs.org'
+          package-manager-cache: false
 
-      - name: Install dependencies
-        run: pnpm install
-
-      - name: Build and release package
-        run: pnpm publish --access public --no-git-checks --tag latest
-        env:
-          NODE_AUTH_TOKEN: ${{secrets.NPM_AUTH_TOKEN}}
-          NPM_CONFIG_PROVENANCE: true
+      - run: npm ci
+      - run: npm run build
+      # - run: npm test
+      - run: pnpm publish

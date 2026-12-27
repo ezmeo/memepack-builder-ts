@@ -18,27 +18,25 @@ jobs:
       - name: Checkout java repo
         uses: actions/checkout@v7
         with:
-          repository: Teahouse-Studios/mcwzh-meme-resourcepack
+          repository: ezmeo/mcwzh-meme-resourcepack
           path: tests/java
 
       - name: Checkout bedrock repo
         uses: actions/checkout@v7
         with:
-          repository: Teahouse-Studios/mcwzh-meme-resourcepack-bedrock
+          repository: ezmeo/mcwzh-meme-resourcepack-bedrock
           path: tests/bedrock
-
-      - uses: pnpm/action-setup@v6
 
       - uses: actions/setup-node@v7
         with:
           node-version: lts/*
-          cache: pnpm
+          cache: npm
 
       - name: Install dependencies
-        run: pnpm install
+        run: npm install
 
       - name: Build project
-        run: pnpm bundle
+        run: npm run bundle
 
       - name: Run tests
         run: |
