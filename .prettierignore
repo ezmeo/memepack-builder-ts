@@ -1,7 +1,0 @@
-.vscode
-dist
-lib
-tests/java
-tests/bedrock
-tests/out
-node_modules

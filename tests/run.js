@@ -1,4 +1,4 @@
-const a = await import('../lib/index.js')
+const _ = await import('../lib/index.js')
 const fs = await import('node:fs/promises')
 
 const java = await import('./test-java.js')
