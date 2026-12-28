@@ -9,7 +9,7 @@ import {
   _isPatchableEntry,
   type ArchivePatchableEntry,
   _isJsonEntry,
-//  type ArchiveJsonEntry,
+  //  type ArchiveJsonEntry,
 } from '../archive/index.js'
 import type { ResourceModule } from '../module/index.js'
 import type { JavaBuildOptions } from '../option/java.js'
@@ -58,7 +58,7 @@ export class JavaPackBuilder extends PackBuilder {
     this.#legacyMappingFilePath = legacyMappingFilePath
   }
 
-/*#applyMcMetaModification(mcMetaOptions: TransformOptions): ArchiveJsonEntry {
+  /*#applyMcMetaModification(mcMetaOptions: TransformOptions): ArchiveJsonEntry {
     const mcMetaDetail = this.entries.get('pack.mcmeta')
     if (!mcMetaDetail) {
       throw new Error('pack.mcmeta does not exist')
@@ -142,7 +142,6 @@ export class JavaPackBuilder extends PackBuilder {
   }
 
   async #addMcMetaEntry(zipFile: ZipFile, mcMetaOptions: TransformOptions) {
-
     // https://zh.minecraft.wiki/w/Pack.mcmeta#%E7%89%88%E6%9C%AC%E9%AA%8C%E8%AF%81
     const mcMetaDetail = this.entries.get('pack.mcmeta')
     if (!mcMetaDetail) {

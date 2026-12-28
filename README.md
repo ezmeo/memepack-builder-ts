@@ -1,6 +1,6 @@
 # memepack-builder-ts
 
-[简体中文](./doc/README.zh-hans.md)
+[简体中文](https://github.com/ezmeo/memepack-builder-ts/blob/master/doc/README.zh-hans.md)
 
 This library provides a builder for packing Memified Chinese Resourcepack.
 
